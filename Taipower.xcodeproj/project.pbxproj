@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4B2DED3C2FCD8DE9004DAE34 /* spec.txt in Resources */ = {isa = PBXBuildFile; fileRef = 4B2DED3B2FCD8DE9004DAE34 /* spec.txt */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		4B2DED132FCD7F97004DAE34 /* Taipower.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Taipower.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4B2DED3B2FCD8DE9004DAE34 /* spec.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = spec.txt; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +39,7 @@
 			children = (
 				4B2DED152FCD7F97004DAE34 /* Taipower */,
 				4B2DED142FCD7F97004DAE34 /* Products */,
+				4B2DED3B2FCD8DE9004DAE34 /* spec.txt */,
 			);
 			sourceTree = "<group>";
 		};
@@ -109,6 +115,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4B2DED3C2FCD8DE9004DAE34 /* spec.txt in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
